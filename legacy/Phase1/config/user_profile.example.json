@@ -1,0 +1,17 @@
+{
+  "assistant_name": "JARVO",
+  "user": {
+    "preferred_name": "",
+    "preferred_languages": [],
+    "communication_preferences": [],
+    "education": "",
+    "interests": [],
+    "technical_skills": [],
+    "computer": {
+      "operating_system": "",
+      "device": ""
+    },
+    "goals": []
+  },
+  "note": "Optional example. Keep personal details in an untracked local copy."
+}

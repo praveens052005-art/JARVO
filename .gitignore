@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.wav
+*.mp3
+*.log
+.env.*
+!.env.example
+config/user_profile.json
+*.zip
+*.lnk
+*.exe
